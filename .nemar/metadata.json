@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Motion-Yucel2014",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings collected to evaluate motion artifacts in long-term clinical NIRS monitoring. It accompanies a study comparing collodion-fixed prism-based optical fibers with conventional fiber attachment for reducing motion artifacts. The data are mirrored on NEMAR from OpenNeuro.",
-  "methods_description": "Data were collected using near-infrared spectroscopy (NIRS) with collodion-fixed prism-based optical fibers. The study was approved by the Massachusetts General Hospital Institutional Review Board.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 7 participants performing instructed head and body movements in a motion-artifact task. Data were acquired with collodion-fixed prism-based optical fibres to evaluate motion artifact reduction for long-term clinical NIRS monitoring. The dataset is distributed in BIDS format with SNIRF files sampled at 50 Hz.",
+  "methods_description": "fNIRS was recorded with collodion-fixed prism-based optical fibres while participants performed instructed head and body movements. Recordings were sampled at 50 Hz and stored as SNIRF files.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -78,8 +78,7 @@
     ".json",
     ".md",
     ".snirf",
-    ".tsv",
-    ".yml"
+    ".tsv"
   ],
-  "source_hash": "70f84a767ff91abaff653ccd96a077d4368135f5c68828c076ccab494d3057f8"
+  "source_hash": "cec9f2325f096ad97292d4a92536ed356fa1e525cee41c08855bc39c2cd03168"
 }
